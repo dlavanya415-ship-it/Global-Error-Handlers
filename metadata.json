@@ -1,0 +1,6 @@
+{
+  "name": "Catalog Error Guard",
+  "description": "Level 3 Spring Boot (Java 21, Maven) reference application and interactive workbench demonstrating @RestControllerAdvice global exception handling, SLF4J + Logback logging, and strict input validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
